@@ -3,15 +3,16 @@
 </a>
 
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="34px"/>, I'm Muhammad Ahtasham Aslam</h1>
-<h3 align="center">Full-Stack & AI Product Engineer from Lahore, Pakistan 🇵🇰</h3>
+<h3 align="center">Full-Stack Engineer · Founder of <a href="https://www.aantechnologies.com">AAN Technologies</a> · Lahore, Pakistan 🇵🇰</h3>
 
 <p align="center">
-  <a href="https://ahtashamkhan.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=640&lines=I+build+AI-powered+MVPs+in+as+little+as+2+weeks;Next.js+%E2%80%A2+React+%E2%80%A2+Nest+%E2%80%A2+TypeScript;LLMs+%E2%80%A2+RAG+%E2%80%A2+Voice+Agents+%E2%80%A2+AI+Workflows;SaaS+Platforms+%E2%80%A2+Web3+dApps+%E2%80%A2+Electron+Apps;4%2B+years+%E2%80%A2+3+companies+%E2%80%A2+40%2B+products+shipped" alt="Typing SVG"/>
+  <a href="https://www.aantechnologies.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=680&lines=Founder+%26+MD+%40+AAN+Technologies;Software+Development+%26+IT+Manager+%40+Niazi+Express;Next.js+%E2%80%A2+React+%E2%80%A2+Node+%E2%80%A2+Nest+%E2%80%A2+TypeScript;LLMs+%E2%80%A2+RAG+%E2%80%A2+Real-time+Voice+Agents;SaaS+%E2%80%A2+Web3+dApps+%E2%80%A2+Electron+%E2%80%A2+3D+Web;6%2B+years+shipping+software+%E2%80%A2+since+2020" alt="Typing SVG"/>
   </a>
 </p>
 
 <p align="center">
+  <a href="https://www.aantechnologies.com"><img src="https://img.shields.io/badge/AAN_Technologies-aantechnologies.com-00D9A0?style=for-the-badge&logoColor=white" alt="AAN Technologies"/></a>
   <a href="https://ahtashamkhan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ahtashamkhan.vercel.app-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/ahtasham-khan-niazi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:niaziahtasham98@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -32,13 +33,15 @@
     <td width="68%" valign="top">
       <h3>🧑‍💻 About Me</h3>
       <p>
-        I'm a <b>Full-Stack & AI developer</b> with <b>4+ years</b> of shipping production software across <b>3 companies</b> and <b>40+ delivered products</b>. I specialize in <b>React, Next.js, Nest and TypeScript</b>, with APIs and <b>AI integrations</b>, plus cloud on <b>Firebase, Supabase and AWS</b>.
+        I'm a <b>full-stack software engineer</b> with <b>6+ years</b> of building web, desktop, AI-integrated and Web3 products, starting in October 2020 and spanning <b>4 companies</b>. I work across the stack: <b>React and Next.js</b> interfaces, <b>Node, Express and Nest</b> APIs, <b>MongoDB and PostgreSQL</b> data layers, integrations and AWS deployment.
       </p>
       <p>
-        I help startups and founders turn ideas into <b>production-ready products</b> in as little as <b>2 weeks</b>: MVPs, SaaS platforms and <b>AI-powered web apps</b> that are fast, scalable and designed to convert. Chrome extensions, Electron apps and Web3 still ship when the product needs them.
+        Today I run <a href="https://www.aantechnologies.com"><b>AAN Technologies</b></a>, a software studio in Lahore that builds web apps, AI voice agents, and mobile and desktop software for clients worldwide. I'm also <b>Software Development & IT Manager at Niazi Express</b>, where I own the company's websites, booking software, integrations and digital operations.
       </p>
       <p>
-        🔭 Currently building <b>AI4U</b>, a real-time voice AI advisor with RAG and lip-synced avatars<br/>
+        🏢 Founder & Managing Director of <a href="https://www.aantechnologies.com"><b>AAN Technologies</b></a><br/>
+        🚌 Software Development & IT Manager at <b>Niazi Express</b> (since Nov 2026)<br/>
+        🎙️ Built the real-time voice pipeline behind <b>AI4U</b>: LiveKit, Deepgram, streaming LLMs, Cartesia and HeyGen<br/>
         🤖 Daily driver: <b>Claude Code, Cursor and Codex</b>, with every line reviewed before merge<br/>
         🎨 I take <b>Figma to production</b> with interfaces that look finished and scale past launch<br/>
         🌍 Working with clients worldwide from <b>Lahore (UTC+5)</b><br/>
@@ -80,7 +83,17 @@ https://github.com/user-attachments/assets/9f5e58c1-72aa-4fb7-ba19-569a8a71478d
     </td>
     <td width="50%" valign="top">
       <h4>🎯 MVPs, SaaS & Design-to-Code</h4>
-      Figma and Adobe XD to production in as little as 2 weeks. Pixel-accurate, responsive interfaces with Tailwind, Material-UI and Ant Design, plus cross-platform desktop apps with Electron.js and browser extensions when the product needs them.
+      Figma and Adobe XD to production. Pixel-accurate, responsive interfaces with Tailwind, Material-UI and Ant Design, plus cross-platform desktop apps with Electron.js and browser extensions when the product needs them.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎬 Motion & 3D Web</h4>
+      Scroll-driven sites with GSAP ScrollTrigger and Lenis, and interactive 3D with Three.js and React Three Fiber: an animated 3D dental guide, a furniture configurator with snapping and GLB export, and cursor-reactive heroes.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏢 Software & IT Leadership</h4>
+      Running AAN Technologies and the IT function at Niazi Express: scoping, architecture, delivery planning, infrastructure and integrations, automation of operational work, and keeping production systems healthy.
     </td>
   </tr>
 </table>
@@ -96,7 +109,7 @@ https://github.com/user-attachments/assets/9f5e58c1-72aa-4fb7-ba19-569a8a71478d
   </tr>
   <tr>
     <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,bootstrap&theme=dark" alt="Frontend"/></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,redux,tailwind,materialui,threejs&theme=dark" alt="Frontend"/></td>
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
@@ -129,6 +142,12 @@ https://github.com/user-attachments/assets/9f5e58c1-72aa-4fb7-ba19-569a8a71478d
   <img src="https://img.shields.io/badge/Cartesia_TTS-A855F7?style=for-the-badge&logoColor=white" alt="Cartesia"/>
   <img src="https://img.shields.io/badge/HeyGen_Avatar-7C3AED?style=for-the-badge&logoColor=white" alt="HeyGen"/>
   <br/>
+  <img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP"/>
+  <img src="https://img.shields.io/badge/Lenis-111111?style=for-the-badge&logoColor=white" alt="Lenis"/>
+  <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="React Three Fiber"/>
+  <img src="https://img.shields.io/badge/TanStack-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack"/>
+  <img src="https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge&logo=brevo&logoColor=white" alt="Brevo"/>
+  <br/>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"/>
   <img src="https://img.shields.io/badge/Codex-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="Codex"/>
@@ -147,18 +166,18 @@ https://github.com/user-attachments/assets/9f5e58c1-72aa-4fb7-ba19-569a8a71478d
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://niaziexpress.pk"><img src="https://github.com/user-attachments/assets/12d6891a-e274-40eb-8b18-f20c35350903" width="100%" alt="Niazi Express"/></a>
-      <h4>🚌 Niazi Express</h4>
-      Intercity bus booking platform for Pakistan with online seat booking, route search and JazzCash payments.<br/>
-      <sub><code>Next.js</code> <code>TypeScript</code> <code>JazzCash</code> <code>Mapbox</code></sub><br/>
-      <a href="https://niaziexpress.pk">🔗 Live</a> · <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
+      <a href="https://www.aantechnologies.com"><img src="assets/aan-technologies.jpg" width="100%" alt="AAN Technologies"/></a>
+      <h4>🏢 AAN Technologies</h4>
+      My software studio's site: a cursor-reactive hero, a pinned services section with six live UI demos, case studies and a light/dark theme reveal.<br/>
+      <sub><code>Next.js 16</code> <code>GSAP</code> <code>Lenis</code> <code>Supabase</code></sub><br/>
+      <a href="https://www.aantechnologies.com">🔗 Live</a> · <a href="https://www.aantechnologies.com/work">📄 Work</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://wattii.com"><img src="https://github.com/user-attachments/assets/a85902fa-641a-4325-86d9-49d516c39577" width="100%" alt="WATTii"/></a>
-      <h4>⚡ WATTii</h4>
-      The proof layer of the decarbonized energy economy: energy evidence, MRV data and impact dashboards.<br/>
-      <sub><code>Next.js</code> <code>GraphQL</code> <code>PostgreSQL</code> <code>MRV</code></sub><br/>
-      <a href="https://wattii.com">🔗 Live</a> · <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
+      <a href="https://niazi-express.vercel.app"><img src="https://github.com/user-attachments/assets/12d6891a-e274-40eb-8b18-f20c35350903" width="100%" alt="Niazi Express"/></a>
+      <h4>🚌 Niazi Express</h4>
+      Intercity bus booking for Pakistan: route search, live seat maps and booking through the Smart Ticket API, with email and PDF receipts.<br/>
+      <sub><code>Next.js 16</code> <code>React 19</code> <code>Zod</code> <code>Mapbox</code></sub><br/>
+      <a href="https://niazi-express.vercel.app">🔗 Preview</a> · <a href="https://github.com/Ahtashamkhanniazi/niazi_express">💻 Code</a> · <a href="#-deep-dive-niazi-express">🔍 Deep Dive</a>
     </td>
   </tr>
   <tr>
@@ -170,58 +189,90 @@ https://github.com/user-attachments/assets/9f5e58c1-72aa-4fb7-ba19-569a8a71478d
       <a href="https://ai4uxp.com">🔗 Live</a> · <a href="#-deep-dive-ai4u">🔍 Deep Dive</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://brightforge.studio"><img src="https://github.com/user-attachments/assets/eb03022e-3e52-4f80-b440-d010489648a2" width="100%" alt="Brightforge"/></a>
-      <h4>🎨 Brightforge</h4>
-      Creative studio website redesign: designs that spark sales and lift your brand.<br/>
-      <sub><code>React</code> <code>TanStack Start</code> <code>Tailwind</code></sub><br/>
-      <a href="https://brightforge.studio">🔗 Live</a> · <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
+      <a href="https://wattii.com"><img src="https://github.com/user-attachments/assets/a85902fa-641a-4325-86d9-49d516c39577" width="100%" alt="WATTii"/></a>
+      <h4>⚡ WATTii</h4>
+      The proof layer of the decarbonized energy economy: energy evidence, MRV data and impact dashboards.<br/>
+      <sub><code>Next.js</code> <code>GraphQL</code> <code>PostgreSQL</code> <code>MRV</code></sub><br/>
+      <a href="https://wattii.com">🔗 Live</a> · <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://shadownode.org"><img src="https://github.com/user-attachments/assets/0ce7d8e3-249b-4f59-985b-79fbf6592b8f" width="100%" alt="Shadow Node"/></a>
       <h4>🛡️ Shadow Node</h4>
-      Decentralized VPN platform with crypto wallet login and a packaged Windows desktop client.<br/>
+      Decentralized VPN platform with wallet login, $SVPN staking and a packaged Windows desktop client.<br/>
       <sub><code>Next.js</code> <code>Web3</code> <code>Electron</code> <code>MongoDB</code></sub><br/>
       <a href="https://shadownode.org">🔗 Live</a> · <a href="https://shadownode.org/vpnexe/ShadowNodeVPN_Windows.exe">💻 Desktop App</a> · <a href="#-deep-dive-shadow-node">🔍 Deep Dive</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ahtashamkhan.vercel.app/#work"><img src="https://github.com/user-attachments/assets/4981d09e-5bbf-4a9a-8363-1885541356bd" width="100%" alt="Moxx Technologies"/></a>
-      <h4>🏢 Moxx Technologies</h4>
-      Business platform with a headless CMS, SEO-first pages and a fast, conversion-focused UI.<br/>
-      <sub><code>MERN</code> <code>TypeScript</code> <code>Contentful</code> <code>SEO</code></sub><br/>
-      <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
+      <a href="https://brightforge.studio"><img src="https://github.com/user-attachments/assets/eb03022e-3e52-4f80-b440-d010489648a2" width="100%" alt="Brightforge"/></a>
+      <h4>🎨 BrighttForge</h4>
+      Video-production agency site with services, portfolio, pricing, team and per-page SEO.<br/>
+      <sub><code>React 19</code> <code>TanStack Start</code> <code>Tailwind v4</code> <code>Radix</code></sub><br/>
+      <a href="https://brightforge.studio">🔗 Live</a> · <a href="https://github.com/Ahtashamkhanniazi/vivid-image-replica">💻 Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://dentist-template-website.vercel.app"><img src="assets/dentist-3d.jpg" width="100%" alt="Dentist 3D website"/></a>
+      <h4>🦷 Dentist 3D Website</h4>
+      A clinic site for nervous patients: an animated 3D tooth guides seven scroll chapters, then a three-step booking prototype with .ics invites.<br/>
+      <sub><code>Three.js</code> <code>WebGL</code> <code>GSAP</code> <code>Vite</code></sub><br/>
+      <a href="https://dentist-template-website.vercel.app">🔗 Live</a> · <a href="https://github.com/Ahtashamkhanniazi/Dentist-Website">💻 Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://beaded-glamour-portfolio.vercel.app"><img src="assets/beaded-glamour.jpg" width="100%" alt="Beaded Glamour"/></a>
+      <h4>💎 Beaded Glamour</h4>
+      Jewelry storefront with catalog, cart, wishlist, checkout flow and an admin dashboard (demo data).<br/>
+      <sub><code>React 18</code> <code>TypeScript</code> <code>shadcn/ui</code> <code>React Query</code></sub><br/>
+      <a href="https://beaded-glamour-portfolio.vercel.app">🔗 Live</a> · <a href="https://github.com/Ahtashamkhanniazi/beaded-glamour-portfolio">💻 Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://moxx.co"><img src="https://github.com/user-attachments/assets/4981d09e-5bbf-4a9a-8363-1885541356bd" width="100%" alt="Moxx Technologies"/></a>
+      <h4>🏢 Moxx Technologies</h4>
+      Digital-services business site with a Contentful headless CMS, SEO-first pages and a fast UI.<br/>
+      <sub><code>Next.js</code> <code>TypeScript</code> <code>Contentful</code> <code>SEO</code></sub><br/>
+      <a href="https://moxx.co">🔗 Site</a> · <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://brickblock.estate"><img src="https://github.com/user-attachments/assets/3f86435b-332b-4591-ab29-bbe2104cd7b8" width="100%" alt="Brick Block"/></a>
       <h4>🧱 Brick Block</h4>
-      End-to-end real-estate tokenization platform for on-chain finance with an investor dashboard.<br/>
+      Real-estate tokenization: fractional ownership, investment pools, staking and an investor dashboard.<br/>
       <sub><code>Next.js</code> <code>MUI</code> <code>Wagmi</code> <code>MongoDB</code></sub><br/>
       <a href="https://brickblock.estate">🔗 Live</a> · <a href="https://dashboard.brickblock.estate">📊 Dashboard</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <a href="https://ahtashamkhan.vercel.app/#work"><img src="https://github.com/user-attachments/assets/67cd9717-69c3-441b-b742-9be4af1d000c" width="100%" alt="MYRO"/></a>
+      <a href="https://myrothedog.com"><img src="https://github.com/user-attachments/assets/67cd9717-69c3-441b-b742-9be4af1d000c" width="100%" alt="MYRO"/></a>
       <h4>🐶 MYRO</h4>
-      Solana memecoin website with Phantom wallet integration, tokenomics and community sections.<br/>
+      Solana community site with Phantom wallet guidance, token info and a merch storefront.<br/>
       <sub><code>React</code> <code>MUI</code> <code>Tailwind</code> <code>Phantom</code></sub><br/>
-      <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
+      <a href="https://myrothedog.com">🔗 Site</a> · <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://smash-bot-five.vercel.app"><img src="assets/smash-bot.jpg" width="100%" alt="Smash Bot"/></a>
+      <h4>🤖 Smash Bot</h4>
+      Landing site for a Telegram crypto-community bot: setup guide, comparisons, tokenomics and light/dark themes.<br/>
+      <sub><code>React 18</code> <code>MUI</code> <code>Redux Toolkit</code> <code>AOS</code></sub><br/>
+      <a href="https://smash-bot-five.vercel.app">🔗 Live</a> · <a href="https://github.com/Ahtashamkhanniazi/Smash-Bot">💻 Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://ahtashamkhan.vercel.app/#work"><img src="https://github.com/user-attachments/assets/430ad8a2-9e4b-425a-80d8-681bc1ab9537" width="100%" alt="Shia Vault"/></a>
       <h4>🏦 Shia Vault</h4>
-      DeFi lending and staking platform with wallet connection and on-chain vault flows.<br/>
+      DeFi lending: lock Shia as collateral and borrow ETH, with guided approvals and transaction states.<br/>
       <sub><code>Next.js</code> <code>Redux</code> <code>Ethers.js</code> <code>Wagmi</code></sub><br/>
       <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://ahtashamkhan.vercel.app/#work"><img src="https://github.com/user-attachments/assets/38c5249f-884c-497d-8b11-ef3961582a8a" width="100%" alt="AnonSol"/></a>
       <h4>🕶️ AnonSol</h4>
-      Crypto privacy finance project across desktop and mobile with tokenomics and a virtual card flow.<br/>
-      <sub><code>MERN</code> <code>Solana</code> <code>Wagmi</code> <code>Tailwind</code></sub><br/>
+      Solana privacy-finance concept with tokenomics, transfer flows and virtual card screens.<br/>
+      <sub><code>React</code> <code>Solana</code> <code>Node</code> <code>Tailwind</code></sub><br/>
       <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
     </td>
   </tr>
@@ -229,25 +280,54 @@ https://github.com/user-attachments/assets/9f5e58c1-72aa-4fb7-ba19-569a8a71478d
     <td width="50%" valign="top">
       <a href="https://ahtashamkhan.vercel.app/#work"><img src="https://github.com/user-attachments/assets/95df672e-d95e-453f-b20b-b7c5191d70e9" width="100%" alt="404 Lab"/></a>
       <h4>🧪 404 Lab</h4>
-      ERC-404 token ecosystem with staking, OTC trading and a full platform dashboard.<br/>
+      No-code ERC-404 token launches with OTC trading and revenue-sharing dashboards.<br/>
       <sub><code>Next.js</code> <code>ERC-404</code> <code>OTC Trading</code> <code>Web3</code></sub><br/>
       <a href="https://ahtashamkhan.vercel.app/#work">📄 Case Study</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://ahtashamkhan.vercel.app"><img src="https://github.com/user-attachments/assets/72746eff-a48c-4004-a6f1-4867559e4a51" width="100%" alt="Portfolio"/></a>
       <h4>✨ This Portfolio</h4>
-      My personal site: full-stack and Web3 engineer portfolio with case studies and animated visuals.<br/>
-      <sub><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Motion</code></sub><br/>
-      <a href="https://ahtashamkhan.vercel.app">🔗 Visit</a>
+      My personal site: animation-led case studies with GSAP ScrollTrigger, SplitText and Flip, Lenis scrolling and Three.js visuals.<br/>
+      <sub><code>React 18</code> <code>Vite</code> <code>GSAP</code> <code>Three.js</code></sub><br/>
+      <a href="https://ahtashamkhan.vercel.app">🔗 Visit</a> · <a href="https://github.com/Ahtashamkhanniazi/ahtasham-khan-portfolio">💻 Code</a>
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>➕ More projects</b> (click to expand)</summary>
+<br/>
+
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| 🛋️ Furniture Configurator | 3D furniture builder: GLB/glTF models, drag-and-drop with magnetic snapping, fabrics and colours, room dimensions, GLB export and PDF reports | React 18, Three.js, React Three Fiber, Drei, Zustand, GSAP | [Preview](https://furniture-configrator.vercel.app) · [Code](https://github.com/Ahtashamkhanniazi/Furniture-configrator) |
+| 🗣️ Speak2Talk | Live language-coaching platform with placement quiz, coaching plans and teacher applications (contributor) | | [Site](https://speak2talk.com) |
+
+</details>
 
 <p align="center">
   <a href="https://ahtashamkhan.vercel.app/#work"><img src="https://img.shields.io/badge/See_all_case_studies-ahtashamkhan.vercel.app-8B5CF6?style=for-the-badge" alt="All projects"/></a>
 </p>
 
 <br/>
+
+<h3 id="-deep-dive-niazi-express">🔍 Deep Dive: Niazi Express</h3>
+
+<details>
+<summary><b>Intercity Bus Booking Platform</b> · Next.js 16 Backend-for-Frontend over a vendor ticketing API · <a href="https://niazi-express.vercel.app">preview</a></summary>
+<br/>
+
+Passengers search routes, pick seats on a live seat map and book, while every booking lives in the operator's Smart Ticket system.
+
+- 🔁 Built a **Backend-for-Frontend API proxy** in Next.js route handlers with Zod validation, caching and rate limiting in front of the Smart Ticket vendor API
+- 🔏 Added **signed trip identifiers and idempotency safeguards** so a trip can't be tampered with or double-booked on retry
+- 💺 City autocomplete, date selection, dynamic routes and schedules, **seat maps** and the full reservation journey
+- 📧 Booking confirmation emails and **PDF receipts** through the Brevo API
+- 🗺️ Terminal maps with Mapbox GL, plus fleet, routes, services and profile pages
+- 🔎 SEO structured data, sitemap, contact form and Google Reviews integration
+
+<sub><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Tailwind</code> <code>shadcn/ui</code> <code>TanStack Query</code> <code>Zod</code> <code>Framer Motion</code> <code>Mapbox GL</code> <code>Brevo</code></sub>
+</details>
 
 <h3 id="-deep-dive-ai4u">🔍 Deep Dive: AI4U</h3>
 
@@ -291,32 +371,52 @@ A Web3-enabled decentralized VPN platform with a companion desktop client for Wi
 <table>
   <tr>
     <td width="26%" valign="top" align="center">
-      <b>Sep 2024 – Present</b><br/>
+      <b>Current</b><br/>
       <sub>Lahore, Pakistan</sub>
     </td>
     <td valign="top">
-      <h4>Senior Full-Stack Developer · <a href="https://code-graphers.com">Code Graphers</a></h4>
-      Built and shipped <b>AI4U</b>, a voice-enabled AI advisor with LLM tool calling and RAG, and set up its AWS CI/CD pipeline. Develop production apps end to end with React, Next.js, Node.js, Nest.js and MongoDB using SSR for performance and SEO. Design RESTful APIs and secure JWT/OAuth flows, optimize MongoDB schemas, indexes and queries, and build reusable UI with Material-UI, Tailwind, Ant Design and Redux. Use Claude Code, Cursor and Codex daily, reviewing every generated line before merge.
+      <h4>Founder & Managing Director · <a href="https://www.aantechnologies.com">AAN Technologies</a></h4>
+      Run a software studio that builds web applications and SaaS, AI agents and voice assistants, mobile apps, desktop software, and the APIs and automation that connect them, for clients in the UK, US, Europe, the Gulf and Pakistan. Lead scoping, architecture, client communication and delivery, and stay hands-on in the code.
     </td>
   </tr>
   <tr>
     <td valign="top" align="center">
-      <b>Mar 2023 – Sep 2024</b><br/>
-      <sub>Islamabad, Pakistan</sub>
+      <b>Nov 2026 – Present</b><br/>
+      <sub>Lahore, Pakistan · Hybrid</sub>
+    </td>
+    <td valign="top">
+      <h4>Software Development & IT Manager · Niazi Express Pvt. Limited</h4>
+      Design, build and maintain the company's websites and web applications, including the online booking platform. Own software infrastructure, integrations and platform health, plan custom tools and automation for transport operations, and lead technical planning for new digital products.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" align="center">
+      <b>Sep 2024 – Oct 2026</b><br/>
+      <sub>Lahore, Pakistan · On-site</sub>
+    </td>
+    <td valign="top">
+      <h4>Full Stack Developer · <a href="https://code-graphers.com">Code Graphers</a></h4>
+      Built the real-time voice pipeline, RAG and AWS CI/CD for <b>AI4U</b>. Delivered production web and desktop apps with React, Next.js, Node.js, Express, Nest.js and MongoDB, Electron apps with Windows packaging, Web3 wallet and contract integrations, JWT auth with role-based access, and Chrome extension and browser automation tools. Used Claude Code, Cursor and Codex daily, reviewing every generated line before merge.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" align="center">
+      <b>Mar 2021 – Sep 2024</b><br/>
+      <sub>Islamabad, Pakistan · On-site</sub>
     </td>
     <td valign="top">
       <h4>MERN Stack Developer · Beard Brothers Technologies</h4>
-      Delivered responsive MERN and Next.js apps for B2B clients, turning Figma and Adobe XD designs into accurate interfaces. Built a <b>cross-platform desktop VPN</b> with Electron.js and React, including a packaged Windows client. Engineered JWT role-based auth and RESTful APIs over optimized MongoDB, and integrated Web3 wallet connection and on-chain flows with Ethers.js, Web3.js, Wagmi and Web3Modal.
+      Built and scaled MERN and Next.js products for client businesses from Figma and Adobe XD designs. Designed MongoDB models and tuned indexes and queries for high-traffic endpoints, implemented JWT sessions and access control, built reusable Material-UI component patterns, integrated Ethers.js, Web3.js, Wagmi and Web3Modal, and contributed to the Electron/React VPN client.
     </td>
   </tr>
   <tr>
     <td valign="top" align="center">
-      <b>Oct 2022 – Feb 2023</b><br/>
-      <sub>Lahore, Pakistan</sub>
+      <b>Oct 2020 – Feb 2021</b><br/>
+      <sub>Lahore, Pakistan · On-site</sub>
     </td>
     <td valign="top">
-      <h4>Associate Front-end Developer · CodeNinja</h4>
-      Intensive hands-on work across the MERN stack and PostgreSQL. Built responsive interfaces with React and Next.js, ensured cross-browser compatibility and collaborated on API integration, applying Agile/Scrum, task estimation and Jira-based tracking.
+      <h4>MERN Stack Trainee · CodeNinja Inc.</h4>
+      Project-based full-stack training across MongoDB, Express, React, Node and PostgreSQL, with Agile/Scrum, Jira tracking, estimation and code reviews.
     </td>
   </tr>
   <tr>
@@ -337,10 +437,11 @@ A Web3-enabled decentralized VPN platform with a companion desktop client for Wi
 
 <p align="center">
   Have an MVP, SaaS or AI product in mind? Send me a few details and it lands straight in my inbox.<br/>
-  I usually reply within <b>24 hours</b>.
+  For team projects, talk to <a href="https://www.aantechnologies.com"><b>AAN Technologies</b></a>. I usually reply within <b>24 hours</b>.
 </p>
 
 <p align="center">
+  <a href="https://www.aantechnologies.com/contact"><img src="https://img.shields.io/badge/Start_a_project-AAN_Technologies-00D9A0?style=for-the-badge&labelColor=111827" alt="Start a project with AAN Technologies"/></a>
   <a href="https://contra.com/ahtasham_khan_niazi_ko6lb9s5"><img src="https://img.shields.io/badge/Hire_me_on-Contra-000000?style=for-the-badge&labelColor=8B5CF6" alt="Hire me on Contra"/></a>
   <a href="mailto:niaziahtasham98@gmail.com"><img src="https://img.shields.io/badge/Email-niaziahtasham98@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://linkedin.com/in/ahtasham-khan-niazi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
